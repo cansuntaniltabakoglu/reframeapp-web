@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Re-Frame – Hesap Silme / Account Deletion</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #FBF7F1;
+      color: #2d2d2d;
+      line-height: 1.7;
+      padding: 24px 16px 64px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    h1 { font-size: 2rem; font-weight: 700; margin-bottom: 8px; color: #1a1a1a; }
+    .subtitle { color: #666; font-size: 0.95rem; margin-bottom: 40px; }
+    .lang-toggle { display: flex; gap: 8px; margin-bottom: 32px; }
+    .lang-btn {
+      padding: 6px 18px; border-radius: 999px; border: 2px solid #B8A9E3;
+      background: transparent; color: #7B6BBF; font-weight: 600;
+      cursor: pointer; font-size: 0.9rem; transition: all .2s;
+    }
+    .lang-btn.active { background: #B8A9E3; color: #fff; }
+    section { margin-bottom: 32px; }
+    h2 { font-size: 1.15rem; font-weight: 700; margin-bottom: 10px; color: #5B4FA8; }
+    p { margin-bottom: 10px; font-size: 0.97rem; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    li { margin-bottom: 6px; font-size: 0.97rem; }
+    .highlight {
+      background: #f0ebff; border-left: 4px solid #B8A9E3;
+      padding: 14px 18px; border-radius: 6px; margin: 16px 0;
+    }
+    .warning {
+      background: #fff4f0; border-left: 4px solid #e07b5c;
+      padding: 14px 18px; border-radius: 6px; margin: 16px 0;
+      color: #7a3a25;
+    }
+    .updated { font-size: 0.85rem; color: #999; margin-bottom: 32px; }
+    a { color: #7B6BBF; }
+    .step {
+      display: flex; align-items: flex-start; gap: 14px;
+      background: #fff; border-radius: 12px;
+      padding: 16px 20px; margin-bottom: 12px;
+      box-shadow: 0 2px 8px rgba(91,79,168,0.07);
+    }
+    .step-num {
+      min-width: 32px; height: 32px; border-radius: 50%;
+      background: #B8A9E3; color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 0.95rem; flex-shrink: 0;
+    }
+    .step-body { flex: 1; }
+    .step-title { font-weight: 600; color: #1a1a1a; margin-bottom: 4px; font-size: 0.97rem; }
+    .step-desc { font-size: 0.93rem; color: #555; margin: 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.93rem; margin-top: 8px; }
+    th { background: #f0ebff; color: #5B4FA8; text-align: left; padding: 10px 12px; font-weight: 700; }
+    td { padding: 9px 12px; border-bottom: 1px solid #ede8f8; vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+    .badge {
+      display: inline-block; padding: 2px 10px; border-radius: 999px;
+      font-size: 0.8rem; font-weight: 600;
+    }
+    .badge-del { background: #fde8e0; color: #c0462a; }
+    .badge-keep { background: #e8f4fd; color: #1a6fa0; }
+    [lang="en"] { display: none; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <h1>Re-Frame</h1>
+  <p class="subtitle">Hesap Silme · Account Deletion</p>
+
+  <div class="lang-toggle">
+    <button class="lang-btn active" onclick="setLang('tr')">Türkçe</button>
+    <button class="lang-btn" onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- ═══════════════════  TÜRKÇE  ═══════════════════ -->
+  <div lang="tr">
+
+    <p class="updated">Son güncelleme: 19 Mart 2025</p>
+
+    <div class="highlight">
+      Re-Frame'de hesabınızı ve tüm verilerinizi kalıcı olarak silebilirsiniz. Bu işlem geri alınamaz.
+    </div>
+
+    <!-- ADIMLAR -->
+    <section>
+      <h2>Hesabınızı Nasıl Silebilirsiniz?</h2>
+
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <p class="step-title">Uygulamayı açın</p>
+          <p class="step-desc">Re-Frame uygulamasını telefonunuzda başlatın ve hesabınıza giriş yapın.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <p class="step-title">Ayarlar ekranına gidin</p>
+          <p class="step-desc">Ana ekranın sağ alt köşesindeki <strong>Profil</strong> simgesine, ardından <strong>Ayarlar</strong> sekmesine dokunun.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <p class="step-title">"Hesabı Sil" seçeneğini bulun</p>
+          <p class="step-desc">Sayfanın en altında bulunan <strong>Hesap ve Veri</strong> bölümünde <strong>Hesabı Kalıcı Olarak Sil</strong> seçeneğine dokunun.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-body">
+          <p class="step-title">Onaylayın</p>
+          <p class="step-desc">Açılan onay ekranında silme işlemini doğrulayın. Hesabınız ve tüm verileriniz <strong>anında ve kalıcı olarak</strong> silinir.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- UYGULAMA YOKSA -->
+    <section>
+      <h2>Uygulamaya Erişiminiz Yoksa</h2>
+      <p>Uygulamayı kullanamıyorsanız aşağıdaki e-posta adresinden talepte bulunabilirsiniz:</p>
+      <div class="highlight">
+        <strong>destek@reframeapp.co</strong><br />
+        <span style="font-size:0.9rem;color:#666;">Konu: Hesap Silme Talebi – lütfen kayıtlı e-posta adresinizi belirtin.</span>
+      </div>
+      <p>Talepler <strong>7 iş günü</strong> içinde işleme alınır.</p>
+    </section>
+
+    <!-- HANGİ VERİLER SİLİNİR -->
+    <section>
+      <h2>Silinen ve Saklanan Veriler</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Veri Türü</th>
+            <th>İşlem</th>
+            <th>Süre</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Düşünce ve oturum kayıtları</td>
+            <td><span class="badge badge-del">Anında Silinir</span></td>
+            <td>0 gün</td>
+          </tr>
+          <tr>
+            <td>Duygu puanları ve ruh hali verileri</td>
+            <td><span class="badge badge-del">Anında Silinir</span></td>
+            <td>0 gün</td>
+          </tr>
+          <tr>
+            <td>Bildirim tercihleri ve uygulama ayarları</td>
+            <td><span class="badge badge-del">Anında Silinir</span></td>
+            <td>0 gün</td>
+          </tr>
+          <tr>
+            <td>E-posta adresi (hesap oluşturduysa)</td>
+            <td><span class="badge badge-del">Anında Silinir</span></td>
+            <td>0 gün</td>
+          </tr>
+          <tr>
+            <td>Anonim cihaz kimliği</td>
+            <td><span class="badge badge-del">Anında Silinir</span></td>
+            <td>0 gün</td>
+          </tr>
+          <tr>
+            <td>Sistem günlükleri (hata kayıtları)</td>
+            <td><span class="badge badge-keep">Saklanır</span></td>
+            <td>En fazla 90 gün – kişisel veri içermez</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="warning" style="margin-top:16px;">
+        Hesap silindikten sonra verileriniz kurtarılamaz. İşlem geri alınamaz.
+      </div>
+    </section>
+
+    <section>
+      <h2>Daha Fazla Bilgi</h2>
+      <p>Gizlilik uygulamalarımız hakkında daha fazla bilgi için <a href="https://reframeapp.co/gizlilik">Gizlilik Politikamızı</a> inceleyebilirsiniz.</p>
+    </section>
+
+  </div>
+
+  <!-- ═══════════════════  ENGLISH  ═══════════════════ -->
+  <div lang="en">
+
+    <p class="updated">Last updated: March 19, 2025</p>
+
+    <div class="highlight">
+      You can permanently delete your Re-Frame account and all associated data at any time. This action cannot be undone.
+    </div>
+
+    <!-- STEPS -->
+    <section>
+      <h2>How to Delete Your Account</h2>
+
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <p class="step-title">Open the app</p>
+          <p class="step-desc">Launch the Re-Frame app on your device and sign in to your account.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <p class="step-title">Go to Settings</p>
+          <p class="step-desc">Tap the <strong>Profile</strong> icon in the bottom-right corner of the home screen, then navigate to the <strong>Settings</strong> tab.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <p class="step-title">Find "Delete Account"</p>
+          <p class="step-desc">Scroll to the bottom of the page and tap <strong>Permanently Delete Account</strong> under the <strong>Account & Data</strong> section.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-body">
+          <p class="step-title">Confirm</p>
+          <p class="step-desc">Confirm the deletion in the dialog that appears. Your account and all data will be <strong>immediately and permanently</strong> deleted.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NO APP ACCESS -->
+    <section>
+      <h2>If You Can't Access the App</h2>
+      <p>If you're unable to access the app, you may submit a request via email:</p>
+      <div class="highlight">
+        <strong>destek@reframeapp.co</strong><br />
+        <span style="font-size:0.9rem;color:#666;">Subject: Account Deletion Request – please include your registered email address.</span>
+      </div>
+      <p>Requests are processed within <strong>7 business days</strong>.</p>
+    </section>
+
+    <!-- DATA TABLE -->
+    <section>
+      <h2>Data Deleted and Retained</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Data Type</th>
+            <th>Action</th>
+            <th>Retention</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Thought and session records</td>
+            <td><span class="badge badge-del">Deleted Immediately</span></td>
+            <td>0 days</td>
+          </tr>
+          <tr>
+            <td>Emotion scores and mood data</td>
+            <td><span class="badge badge-del">Deleted Immediately</span></td>
+            <td>0 days</td>
+          </tr>
+          <tr>
+            <td>Notification preferences and app settings</td>
+            <td><span class="badge badge-del">Deleted Immediately</span></td>
+            <td>0 days</td>
+          </tr>
+          <tr>
+            <td>Email address (if account was created)</td>
+            <td><span class="badge badge-del">Deleted Immediately</span></td>
+            <td>0 days</td>
+          </tr>
+          <tr>
+            <td>Anonymous device identifier</td>
+            <td><span class="badge badge-del">Deleted Immediately</span></td>
+            <td>0 days</td>
+          </tr>
+          <tr>
+            <td>System logs (error logs)</td>
+            <td><span class="badge badge-keep">Retained</span></td>
+            <td>Up to 90 days – contains no personal data</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="warning" style="margin-top:16px;">
+        Once deleted, your data cannot be recovered. This action is irreversible.
+      </div>
+    </section>
+
+    <section>
+      <h2>More Information</h2>
+      <p>For more information about our privacy practices, please review our <a href="https://reframeapp.co/gizlilik">Privacy Policy</a>.</p>
+    </section>
+
+  </div>
+
+</div>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('[lang]').forEach(el => {
+      el.style.display = el.getAttribute('lang') === lang ? '' : 'none';
+    });
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.textContent.toLowerCase().includes(lang === 'tr' ? 'türkçe' : 'english'));
+    });
+  }
+</script>
+</body>
+</html>

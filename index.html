@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Re-Frame – Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #FBF7F1;
+      color: #2d2d2d;
+      line-height: 1.7;
+      padding: 24px 16px 64px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    h1 { font-size: 2rem; font-weight: 700; margin-bottom: 8px; color: #1a1a1a; }
+    .subtitle { color: #666; font-size: 0.95rem; margin-bottom: 40px; }
+    .lang-toggle { display: flex; gap: 8px; margin-bottom: 32px; }
+    .lang-btn {
+      padding: 6px 18px; border-radius: 999px; border: 2px solid #B8A9E3;
+      background: transparent; color: #7B6BBF; font-weight: 600;
+      cursor: pointer; font-size: 0.9rem; transition: all .2s;
+    }
+    .lang-btn.active { background: #B8A9E3; color: #fff; }
+    section { margin-bottom: 32px; }
+    h2 { font-size: 1.15rem; font-weight: 700; margin-bottom: 10px; color: #5B4FA8; }
+    p { margin-bottom: 10px; font-size: 0.97rem; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    li { margin-bottom: 6px; font-size: 0.97rem; }
+    .highlight {
+      background: #f0ebff; border-left: 4px solid #B8A9E3;
+      padding: 14px 18px; border-radius: 6px; margin: 16px 0;
+    }
+    .updated { font-size: 0.85rem; color: #999; margin-bottom: 32px; }
+    a { color: #7B6BBF; }
+    [lang="en"] { display: none; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <h1>Re-Frame</h1>
+  <p class="subtitle">Gizlilik Politikası · Privacy Policy</p>
+
+  <div class="lang-toggle">
+    <button class="lang-btn active" onclick="setLang('tr')">Türkçe</button>
+    <button class="lang-btn" onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- ═══════════════════  TÜRKÇE  ═══════════════════ -->
+  <div lang="tr">
+
+    <p class="updated">Son güncelleme: 17 Mart 2025</p>
+
+    <div class="highlight">
+      Re-Frame hiçbir zaman adınızı, e-posta adresinizi veya telefon numaranızı talep etmez. Uygulama tamamen anonim olarak çalışır.
+    </div>
+
+    <section>
+      <h2>1. Genel Bakış</h2>
+      <p>Re-Frame ("uygulama"), Bilişsel Davranış Terapisi (BDT) tekniklerini kullanarak olumsuz düşünceleri yeniden çerçevelemenize yardımcı olan bir zihinsel sağlık aracıdır. Bu gizlilik politikası, hangi verilerin toplandığını, nasıl kullanıldığını ve nasıl korunduğunu açıklar.</p>
+    </section>
+
+    <section>
+      <h2>2. Topladığımız Veriler</h2>
+
+      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.1 Anonim Cihaz Kimliği</h3>
+      <p>Uygulama ilk açıldığında, cihazınızda rastgele ve benzersiz bir kimlik oluşturulur. Bu kimlik:</p>
+      <ul>
+        <li>Hiçbir kişisel bilgiyle ilişkilendirilemez.</li>
+        <li>Yalnızca verilerinizin farklı oturumlar arasında senkronize edilmesi için kullanılır.</li>
+        <li>Uygulamayı yeniden yükleyerek sıfırlanabilir.</li>
+      </ul>
+
+      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.2 Düşünce ve Oturum Verileri</h3>
+      <p>Uygulamaya girdiğiniz aşağıdaki veriler bulut sunucusunda (Supabase) saklanır:</p>
+      <ul>
+        <li>Durumlar ve otomatik düşünceler</li>
+        <li>Duygular ve ruh hali puanları</li>
+        <li>Tespit edilen bilişsel çarpıtmalar</li>
+        <li>Alternatif düşünceler ve yeniden çerçevelenen içerik</li>
+        <li>Egzersiz ve günlük kayıtları</li>
+      </ul>
+      <p>Bu veriler <strong>yalnızca anonim cihaz kimliğinizle</strong> ilişkilendirilir; hiçbir şekilde kimliğinize bağlanamaz.</p>
+
+      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.3 Push Bildirim İzni</h3>
+      <p>Hatırlatıcıları etkinleştirirseniz, push bildirimi için cihaz tokenı alınır. Bu token yalnızca bildirim göndermek amacıyla kullanılır ve üçüncü taraflarla paylaşılmaz.</p>
+
+      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.4 Yapay Zeka İşleme</h3>
+      <p>Düşüncelerinizi analiz etmek için Anthropic Claude API kullanılır. İçerikler yalnızca yanıt üretmek amacıyla işlenir ve eğitim verisi olarak kullanılmaz. Anthropic'in gizlilik politikasına <a href="https://www.anthropic.com/privacy" target="_blank">buradan</a> ulaşabilirsiniz.</p>
+    </section>
+
+    <section>
+      <h2>3. Verilerin Kullanım Amacı</h2>
+      <ul>
+        <li>Düşünce geçmişinizi ve ilerlemenizi gösterme</li>
+        <li>Kişiselleştirilmiş BDT egzersizleri sunma</li>
+        <li>Haftalık raporlar ve tetikleyici analizi üretme</li>
+        <li>Cihazlar arası senkronizasyon (aynı cihaz kimliğiyle)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Veri Paylaşımı</h2>
+      <p>Verileriniz hiçbir üçüncü tarafla satılmaz veya pazarlama amacıyla paylaşılmaz. Yalnızca şu altyapı sağlayıcılarına aktarılır:</p>
+      <ul>
+        <li><strong>Supabase</strong> – Bulut veritabanı (AB GDPR uyumlu)</li>
+        <li><strong>Anthropic</strong> – Yapay zeka analizi</li>
+        <li><strong>Expo / Firebase</strong> – Push bildirimleri</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Veri Güvenliği</h2>
+      <ul>
+        <li>Tüm aktarımlar TLS/HTTPS ile şifrelenir.</li>
+        <li>Supabase, endüstri standardı şifreleme kullanır.</li>
+        <li>Ad, e-posta veya telefon numarası hiçbir zaman toplanmaz.</li>
+      </ul>
+    </section>
+
+    <section id="account-deletion">
+      <h2>6. Hesap ve Veri Silme</h2>
+      <p>Re-Frame uygulaması iki ayrı silme seçeneği sunar:</p>
+      <ul>
+        <li><strong>Yalnızca Verileri Sil:</strong> Ayarlar → "Tüm Verileri Sıfırla" seçeneğiyle hesabınızı kapatmadan tüm düşünce kayıtlarınızı, günlüklerinizi ve oturum verilerinizi kalıcı olarak silebilirsiniz.</li>
+        <li><strong>Hesabı ve Tüm Verileri Sil:</strong> Ayarlar → "Hesabı Sil" seçeneğiyle hesabınız ve tüm ilişkili veriler kalıcı olarak silinir. Bu işlem geri alınamaz.</li>
+      </ul>
+      <p>Her iki işlem de sunucudaki (Supabase) ve cihazdaki tüm verileri siler. Silme işlemi anında gerçekleşir, ek saklama süresi uygulanmaz.</p>
+      <p>Yardıma ihtiyaç duyarsanız <a href="mailto:tidemobile.contact@gmail.com">tidemobile.contact@gmail.com</a> adresine yazabilirsiniz.</p>
+    </section>
+
+    <section>
+      <h2>7. Çocukların Gizliliği</h2>
+      <p>Re-Frame 13 yaşın altındaki çocuklara yönelik değildir ve bilerek bu yaş grubundan veri toplamaz. Eğer 13 yaşından küçük bir çocuğa ait veri toplandığını düşünüyorsanız lütfen bizimle iletişime geçin.</p>
+    </section>
+
+    <section>
+      <h2>8. Politika Değişiklikleri</h2>
+      <p>Bu politikada yapılacak önemli değişiklikler uygulama içinde bildirilecektir. Güncel politika her zaman bu sayfada yayımlanır.</p>
+    </section>
+
+    <section>
+      <h2>9. İletişim</h2>
+      <p>Gizlilikle ilgili sorularınız için: <a href="mailto:tidemobile.contact@gmail.com">tidemobile.contact@gmail.com</a></p>
+    </section>
+
+  </div>
+
+  <!-- ═══════════════════  ENGLISH  ═══════════════════ -->
+  <div lang="en">
+
+    <p class="updated">Last updated: March 17, 2025</p>
+
+    <div class="highlight">
+      Re-Frame never asks for your name, email address, or phone number. The app operates entirely anonymously.
+    </div>
+
+    <section>
+      <h2>1. Overview</h2>
+      <p>Re-Frame ("the app") is a mental health tool that helps you reframe negative thoughts using Cognitive Behavioral Therapy (CBT) techniques. This privacy policy explains what data is collected, how it is used, and how it is protected.</p>
+    </section>
+
+    <section>
+      <h2>2. Data We Collect</h2>
+
+      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.1 Anonymous Device ID</h3>
+      <p>When you first open the app, a random, unique identifier is generated on your device. This ID:</p>
+      <ul>
+        <li>Cannot be linked to any personal information.</li>
+        <li>Is used only to sync your data across sessions.</li>
+        <li>Can be reset by reinstalling the app.</li>
+      </ul>
+
+      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.2 Thought &amp; Session Data</h3>
+      <p>The following content you enter is stored in our cloud (Supabase):</p>
+      <ul>
+        <li>Situations and automatic thoughts</li>
+        <li>Emotions and mood scores</li>
+        <li>Detected cognitive distortions</li>
+        <li>Alternative thoughts and reframed content</li>
+        <li>Exercise and journal entries</li>
+      </ul>
+      <p>This data is linked <strong>only to your anonymous device ID</strong> and cannot be traced back to your identity.</p>
+
+      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.3 Push Notification Permission</h3>
+      <p>If you enable reminders, a device push token is obtained. This token is used solely to send notifications and is not shared with third parties.</p>
+
+      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.4 AI Processing</h3>
+      <p>The Anthropic Claude API is used to analyze your thoughts. Content is processed only to generate a response and is not used for model training. See Anthropic's privacy policy at <a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a>.</p>
+    </section>
+
+    <section>
+      <h2>3. How We Use Your Data</h2>
+      <ul>
+        <li>Display your thought history and progress</li>
+        <li>Provide personalized CBT exercises</li>
+        <li>Generate weekly reports and trigger analysis</li>
+        <li>Sync data across sessions (via the same device ID)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Data Sharing</h2>
+      <p>Your data is never sold or shared with third parties for marketing. It is transmitted only to the following infrastructure providers:</p>
+      <ul>
+        <li><strong>Supabase</strong> – Cloud database (GDPR compliant)</li>
+        <li><strong>Anthropic</strong> – AI analysis</li>
+        <li><strong>Expo / Firebase</strong> – Push notifications</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Data Security</h2>
+      <ul>
+        <li>All transmissions are encrypted with TLS/HTTPS.</li>
+        <li>Supabase uses industry-standard encryption at rest.</li>
+        <li>No name, email, or phone number is ever collected.</li>
+      </ul>
+    </section>
+
+    <section id="account-deletion-en">
+      <h2>6. Account &amp; Data Deletion</h2>
+      <p>Re-Frame provides two separate deletion options:</p>
+      <ul>
+        <li><strong>Delete Data Only:</strong> Go to Settings → "Reset All Data" to permanently delete all your thought records, journal entries, and session data without closing your account.</li>
+        <li><strong>Delete Account &amp; All Data:</strong> Go to Settings → "Delete Account" to permanently delete your account and all associated data. This action cannot be undone.</li>
+      </ul>
+      <p>Both actions delete all data from the server (Supabase) and the device immediately. No additional retention period applies.</p>
+      <p>If you need assistance, contact us at <a href="mailto:tidemobile.contact@gmail.com">tidemobile.contact@gmail.com</a>.</p>
+    </section>
+
+    <section>
+      <h2>7. Children's Privacy</h2>
+      <p>Re-Frame is not directed at children under 13 and does not knowingly collect data from them. If you believe data from a child under 13 has been collected, please contact us.</p>
+    </section>
+
+    <section>
+      <h2>8. Policy Changes</h2>
+      <p>Significant changes to this policy will be notified within the app. The current policy is always published on this page.</p>
+    </section>
+
+    <section>
+      <h2>9. Contact</h2>
+      <p>For privacy-related questions: <a href="mailto:tidemobile.contact@gmail.com">tidemobile.contact@gmail.com</a></p>
+    </section>
+
+  </div>
+
+</div>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('[lang]').forEach(el => {
+      el.style.display = el.getAttribute('lang') === lang ? 'block' : 'none';
+    });
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.textContent.toLowerCase().includes(lang === 'tr' ? 'türk' : 'eng'));
+    });
+  }
+</script>
+</body>
+</html>
