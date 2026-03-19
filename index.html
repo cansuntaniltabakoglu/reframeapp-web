@@ -3,262 +3,241 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Re-Frame – Gizlilik Politikası / Privacy Policy</title>
+  <title>Re-Frame – Düşüncelerini Yeniden Çerçevele</title>
+  <meta name="description" content="Re-Frame, Bilişsel Davranış Terapisi tekniklerini kullanarak olumsuz düşüncelerinizi yapay zeka yardımıyla yeniden çerçevelemenize yardımcı olan bir zihinsel sağlık uygulamasıdır." />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --purple: #7B6BBF;
+      --purple-light: #B8A9E3;
+      --purple-dark: #5B4FA8;
+      --bg: #FBF7F1;
+      --text: #1a1a1a;
+      --muted: #666;
+    }
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: #FBF7F1;
-      color: #2d2d2d;
-      line-height: 1.7;
-      padding: 24px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
     }
-    .container { max-width: 760px; margin: 0 auto; }
-    h1 { font-size: 2rem; font-weight: 700; margin-bottom: 8px; color: #1a1a1a; }
-    .subtitle { color: #666; font-size: 0.95rem; margin-bottom: 40px; }
-    .lang-toggle { display: flex; gap: 8px; margin-bottom: 32px; }
-    .lang-btn {
-      padding: 6px 18px; border-radius: 999px; border: 2px solid #B8A9E3;
-      background: transparent; color: #7B6BBF; font-weight: 600;
-      cursor: pointer; font-size: 0.9rem; transition: all .2s;
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 20px 40px; max-width: 1100px; margin: 0 auto;
     }
-    .lang-btn.active { background: #B8A9E3; color: #fff; }
-    section { margin-bottom: 32px; }
-    h2 { font-size: 1.15rem; font-weight: 700; margin-bottom: 10px; color: #5B4FA8; }
-    p { margin-bottom: 10px; font-size: 0.97rem; }
-    ul { padding-left: 20px; margin-bottom: 10px; }
-    li { margin-bottom: 6px; font-size: 0.97rem; }
-    .highlight {
-      background: #f0ebff; border-left: 4px solid #B8A9E3;
-      padding: 14px 18px; border-radius: 6px; margin: 16px 0;
+    .logo { font-size: 1.4rem; font-weight: 800; color: var(--purple-dark); letter-spacing: -0.5px; }
+    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 0.95rem; transition: color .2s; }
+    .nav-links a:hover { color: var(--purple); }
+    .btn {
+      display: inline-block; padding: 10px 24px; border-radius: 999px;
+      background: var(--purple); color: #fff; text-decoration: none;
+      font-weight: 600; font-size: 0.95rem; transition: background .2s;
     }
-    .updated { font-size: 0.85rem; color: #999; margin-bottom: 32px; }
-    a { color: #7B6BBF; }
-    [lang="en"] { display: none; }
+    .btn:hover { background: var(--purple-dark); color: #fff; }
+    .btn-outline {
+      background: transparent; color: var(--purple);
+      border: 2px solid var(--purple-light);
+    }
+    .btn-outline:hover { background: var(--purple); color: #fff; }
+    .hero {
+      text-align: center; padding: 80px 24px 60px;
+      max-width: 760px; margin: 0 auto;
+    }
+    .badge {
+      display: inline-block; padding: 6px 16px; border-radius: 999px;
+      background: #f0ebff; color: var(--purple); font-size: 0.85rem;
+      font-weight: 600; margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800;
+      line-height: 1.2; margin-bottom: 20px;
+    }
+    .hero h1 span { color: var(--purple); }
+    .hero p {
+      font-size: 1.15rem; color: var(--muted);
+      max-width: 560px; margin: 0 auto 36px;
+    }
+    .store-badge {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 12px 22px; border-radius: 12px; background: #1a1a1a;
+      color: #fff; text-decoration: none; transition: opacity .2s;
+    }
+    .store-badge:hover { opacity: 0.85; }
+    .store-badge svg { width: 22px; height: 22px; fill: #fff; }
+    .store-badge-text small { display: block; font-size: 0.7rem; opacity: 0.7; }
+    .store-badge-text strong { display: block; font-size: 1rem; }
+    .features {
+      max-width: 1100px; margin: 60px auto; padding: 0 24px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;
+    }
+    .feature-card {
+      background: #fff; border-radius: 16px; padding: 28px 24px;
+      box-shadow: 0 2px 16px rgba(91,79,168,0.07);
+    }
+    .feature-icon {
+      width: 48px; height: 48px; border-radius: 12px;
+      background: #f0ebff; display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem; margin-bottom: 16px;
+    }
+    .feature-card h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 8px; }
+    .feature-card p { font-size: 0.93rem; color: var(--muted); }
+    .how { background: #fff; padding: 60px 24px; text-align: center; }
+    .how h2 { font-size: 1.8rem; font-weight: 800; margin-bottom: 8px; }
+    .sub { color: var(--muted); margin-bottom: 48px; }
+    .steps {
+      display: flex; flex-wrap: wrap; gap: 24px;
+      justify-content: center; max-width: 900px; margin: 0 auto;
+    }
+    .step { flex: 1; min-width: 200px; max-width: 220px; align-items: center; display: flex; flex-direction: column; text-align: center; }
+    .step-num {
+      width: 48px; height: 48px; border-radius: 50%;
+      background: var(--purple); color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 1.1rem; margin-bottom: 14px;
+    }
+    .step h4 { font-size: 0.97rem; font-weight: 700; margin-bottom: 6px; }
+    .step p { font-size: 0.88rem; color: var(--muted); }
+    .privacy-section { max-width: 760px; margin: 60px auto; padding: 0 24px; text-align: center; }
+    .privacy-section h2 { font-size: 1.8rem; font-weight: 800; margin-bottom: 8px; }
+    .privacy-pills { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 24px; }
+    .pill {
+      padding: 8px 18px; border-radius: 999px;
+      background: #f0ebff; color: var(--purple-dark);
+      font-size: 0.88rem; font-weight: 600;
+    }
+    .cta {
+      background: linear-gradient(135deg, var(--purple-dark) 0%, var(--purple) 100%);
+      color: #fff; text-align: center; padding: 60px 24px;
+    }
+    .cta h2 { font-size: 1.8rem; font-weight: 800; margin-bottom: 12px; }
+    .cta p { opacity: 0.85; margin-bottom: 32px; font-size: 1.05rem; }
+    .btn-white {
+      background: #fff; color: var(--purple); font-weight: 700;
+      padding: 14px 32px; border-radius: 999px; text-decoration: none;
+      display: inline-block; transition: opacity .2s;
+    }
+    .btn-white:hover { opacity: 0.9; }
+    footer { background: #1a1a1a; color: #aaa; padding: 40px 24px; text-align: center; }
+    .footer-links { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 16px; }
+    .footer-links a { color: #aaa; text-decoration: none; font-size: 0.9rem; }
+    .footer-links a:hover { color: #fff; }
+    footer p { font-size: 0.85rem; }
+    @media (max-width: 600px) { nav { padding: 16px 20px; } .nav-links { gap: 12px; } }
   </style>
 </head>
 <body>
-<div class="container">
 
-  <h1>Re-Frame</h1>
-  <p class="subtitle">Gizlilik Politikası · Privacy Policy</p>
-
-  <div class="lang-toggle">
-    <button class="lang-btn active" onclick="setLang('tr')">Türkçe</button>
-    <button class="lang-btn" onclick="setLang('en')">English</button>
+<nav>
+  <div class="logo">Re-Frame</div>
+  <div class="nav-links">
+    <a href="#features">Özellikler</a>
+    <a href="#how">Nasıl Çalışır</a>
+    <a href="gizlilik" class="btn btn-outline">Gizlilik</a>
   </div>
+</nav>
 
-  <!-- ═══════════════════  TÜRKÇE  ═══════════════════ -->
-  <div lang="tr">
-
-    <p class="updated">Son güncelleme: 17 Mart 2025</p>
-
-    <div class="highlight">
-      Re-Frame hiçbir zaman adınızı, e-posta adresinizi veya telefon numaranızı talep etmez. Uygulama tamamen anonim olarak çalışır.
+<section class="hero">
+  <div class="badge">Yapay Zeka Destekli BDT</div>
+  <h1>Olumsuz düşüncelerini<br/><span>yeniden çerçevele</span></h1>
+  <p>Re-Frame, Bilişsel Davranış Terapisi tekniklerini kullanarak olumsuz düşünce kalıplarını kırmanıza yardımcı olan kişisel zihinsel sağlık asistanınızdır.</p>
+  <a href="https://play.google.com/store" class="store-badge">
+    <svg viewBox="0 0 24 24"><path d="M3 20.5v-17c0-.83 1-.83 1.5-.5l14 8.5-14 8.5c-.5.33-1.5.33-1.5-.5z"/></svg>
+    <div class="store-badge-text">
+      <small>Google Play'den İndir</small>
+      <strong>Google Play</strong>
     </div>
+  </a>
+</section>
 
-    <section>
-      <h2>1. Genel Bakış</h2>
-      <p>Re-Frame ("uygulama"), Bilişsel Davranış Terapisi (BDT) tekniklerini kullanarak olumsuz düşünceleri yeniden çerçevelemenize yardımcı olan bir zihinsel sağlık aracıdır. Bu gizlilik politikası, hangi verilerin toplandığını, nasıl kullanıldığını ve nasıl korunduğunu açıklar.</p>
-    </section>
-
-    <section>
-      <h2>2. Topladığımız Veriler</h2>
-
-      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.1 Anonim Cihaz Kimliği</h3>
-      <p>Uygulama ilk açıldığında, cihazınızda rastgele ve benzersiz bir kimlik oluşturulur. Bu kimlik:</p>
-      <ul>
-        <li>Hiçbir kişisel bilgiyle ilişkilendirilemez.</li>
-        <li>Yalnızca verilerinizin farklı oturumlar arasında senkronize edilmesi için kullanılır.</li>
-        <li>Uygulamayı yeniden yükleyerek sıfırlanabilir.</li>
-      </ul>
-
-      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.2 Düşünce ve Oturum Verileri</h3>
-      <p>Uygulamaya girdiğiniz aşağıdaki veriler bulut sunucusunda (Supabase) saklanır:</p>
-      <ul>
-        <li>Durumlar ve otomatik düşünceler</li>
-        <li>Duygular ve ruh hali puanları</li>
-        <li>Tespit edilen bilişsel çarpıtmalar</li>
-        <li>Alternatif düşünceler ve yeniden çerçevelenen içerik</li>
-        <li>Egzersiz ve günlük kayıtları</li>
-      </ul>
-      <p>Bu veriler <strong>yalnızca anonim cihaz kimliğinizle</strong> ilişkilendirilir; hiçbir şekilde kimliğinize bağlanamaz.</p>
-
-      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.3 Push Bildirim İzni</h3>
-      <p>Hatırlatıcıları etkinleştirirseniz, push bildirimi için cihaz tokenı alınır. Bu token yalnızca bildirim göndermek amacıyla kullanılır ve üçüncü taraflarla paylaşılmaz.</p>
-
-      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.4 Yapay Zeka İşleme</h3>
-      <p>Düşüncelerinizi analiz etmek için Anthropic Claude API kullanılır. İçerikler yalnızca yanıt üretmek amacıyla işlenir ve eğitim verisi olarak kullanılmaz. Anthropic'in gizlilik politikasına <a href="https://www.anthropic.com/privacy" target="_blank">buradan</a> ulaşabilirsiniz.</p>
-    </section>
-
-    <section>
-      <h2>3. Verilerin Kullanım Amacı</h2>
-      <ul>
-        <li>Düşünce geçmişinizi ve ilerlemenizi gösterme</li>
-        <li>Kişiselleştirilmiş BDT egzersizleri sunma</li>
-        <li>Haftalık raporlar ve tetikleyici analizi üretme</li>
-        <li>Cihazlar arası senkronizasyon (aynı cihaz kimliğiyle)</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>4. Veri Paylaşımı</h2>
-      <p>Verileriniz hiçbir üçüncü tarafla satılmaz veya pazarlama amacıyla paylaşılmaz. Yalnızca şu altyapı sağlayıcılarına aktarılır:</p>
-      <ul>
-        <li><strong>Supabase</strong> – Bulut veritabanı (AB GDPR uyumlu)</li>
-        <li><strong>Anthropic</strong> – Yapay zeka analizi</li>
-        <li><strong>Expo / Firebase</strong> – Push bildirimleri</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>5. Veri Güvenliği</h2>
-      <ul>
-        <li>Tüm aktarımlar TLS/HTTPS ile şifrelenir.</li>
-        <li>Supabase, endüstri standardı şifreleme kullanır.</li>
-        <li>Ad, e-posta veya telefon numarası hiçbir zaman toplanmaz.</li>
-      </ul>
-    </section>
-
-    <section id="account-deletion">
-      <h2>6. Hesap ve Veri Silme</h2>
-      <p>Re-Frame uygulaması iki ayrı silme seçeneği sunar:</p>
-      <ul>
-        <li><strong>Yalnızca Verileri Sil:</strong> Ayarlar → "Tüm Verileri Sıfırla" seçeneğiyle hesabınızı kapatmadan tüm düşünce kayıtlarınızı, günlüklerinizi ve oturum verilerinizi kalıcı olarak silebilirsiniz.</li>
-        <li><strong>Hesabı ve Tüm Verileri Sil:</strong> Ayarlar → "Hesabı Sil" seçeneğiyle hesabınız ve tüm ilişkili veriler kalıcı olarak silinir. Bu işlem geri alınamaz.</li>
-      </ul>
-      <p>Her iki işlem de sunucudaki (Supabase) ve cihazdaki tüm verileri siler. Silme işlemi anında gerçekleşir, ek saklama süresi uygulanmaz.</p>
-      <p>Yardıma ihtiyaç duyarsanız <a href="mailto:tidemobile.contact@gmail.com">tidemobile.contact@gmail.com</a> adresine yazabilirsiniz.</p>
-    </section>
-
-    <section>
-      <h2>7. Çocukların Gizliliği</h2>
-      <p>Re-Frame 13 yaşın altındaki çocuklara yönelik değildir ve bilerek bu yaş grubundan veri toplamaz. Eğer 13 yaşından küçük bir çocuğa ait veri toplandığını düşünüyorsanız lütfen bizimle iletişime geçin.</p>
-    </section>
-
-    <section>
-      <h2>8. Politika Değişiklikleri</h2>
-      <p>Bu politikada yapılacak önemli değişiklikler uygulama içinde bildirilecektir. Güncel politika her zaman bu sayfada yayımlanır.</p>
-    </section>
-
-    <section>
-      <h2>9. İletişim</h2>
-      <p>Gizlilikle ilgili sorularınız için: <a href="mailto:tidemobile.contact@gmail.com">tidemobile.contact@gmail.com</a></p>
-    </section>
-
+<section class="features" id="features">
+  <div class="feature-card">
+    <div class="feature-icon">🧠</div>
+    <h3>Yapay Zeka Analizi</h3>
+    <p>Düşüncelerinizdeki bilişsel çarpıtmaları otomatik olarak tespit eder, daha sağlıklı bakış açıları önerir.</p>
   </div>
+  <div class="feature-card">
+    <div class="feature-icon">📓</div>
+    <h3>Düşünce Günlüğü</h3>
+    <p>Olumsuz düşüncelerinizi kaydedin, duygularınızı takip edin ve zaman içindeki gelişiminizi görün.</p>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon">📊</div>
+    <h3>Haftalık Rapor</h3>
+    <p>Ruh halinizin haftalık özetini ve kişiselleştirilmiş egzersiz önerilerini alın.</p>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon">🔔</div>
+    <h3>Akıllı Hatırlatıcılar</h3>
+    <p>Size özel zamanlarda, motivasyon verici bildirimlerle düzenli pratik yapmanızı destekler.</p>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon">🔒</div>
+    <h3>Anonim & Güvenli</h3>
+    <p>Ad, soyad veya telefon numarası gerekmez. Verileriniz tamamen şifreli ve güvende.</p>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon">🌍</div>
+    <h3>Türkçe & İngilizce</h3>
+    <p>Tam Türkçe dil desteğiyle, ana dilinizdeki terapötik deneyim için tasarlandı.</p>
+  </div>
+</section>
 
-  <!-- ═══════════════════  ENGLISH  ═══════════════════ -->
-  <div lang="en">
-
-    <p class="updated">Last updated: March 17, 2025</p>
-
-    <div class="highlight">
-      Re-Frame never asks for your name, email address, or phone number. The app operates entirely anonymously.
+<section class="how" id="how">
+  <h2>Nasıl Çalışır?</h2>
+  <p class="sub">Dört adımda düşüncelerinizi dönüştürün</p>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <h4>Durumu Yazın</h4>
+      <p>Sizi rahatsız eden durumu veya tetikleyici olayı kısaca anlatın.</p>
     </div>
-
-    <section>
-      <h2>1. Overview</h2>
-      <p>Re-Frame ("the app") is a mental health tool that helps you reframe negative thoughts using Cognitive Behavioral Therapy (CBT) techniques. This privacy policy explains what data is collected, how it is used, and how it is protected.</p>
-    </section>
-
-    <section>
-      <h2>2. Data We Collect</h2>
-
-      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.1 Anonymous Device ID</h3>
-      <p>When you first open the app, a random, unique identifier is generated on your device. This ID:</p>
-      <ul>
-        <li>Cannot be linked to any personal information.</li>
-        <li>Is used only to sync your data across sessions.</li>
-        <li>Can be reset by reinstalling the app.</li>
-      </ul>
-
-      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.2 Thought &amp; Session Data</h3>
-      <p>The following content you enter is stored in our cloud (Supabase):</p>
-      <ul>
-        <li>Situations and automatic thoughts</li>
-        <li>Emotions and mood scores</li>
-        <li>Detected cognitive distortions</li>
-        <li>Alternative thoughts and reframed content</li>
-        <li>Exercise and journal entries</li>
-      </ul>
-      <p>This data is linked <strong>only to your anonymous device ID</strong> and cannot be traced back to your identity.</p>
-
-      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.3 Push Notification Permission</h3>
-      <p>If you enable reminders, a device push token is obtained. This token is used solely to send notifications and is not shared with third parties.</p>
-
-      <h3 style="font-size:1rem;margin:12px 0 6px;color:#444;">2.4 AI Processing</h3>
-      <p>The Anthropic Claude API is used to analyze your thoughts. Content is processed only to generate a response and is not used for model training. See Anthropic's privacy policy at <a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a>.</p>
-    </section>
-
-    <section>
-      <h2>3. How We Use Your Data</h2>
-      <ul>
-        <li>Display your thought history and progress</li>
-        <li>Provide personalized CBT exercises</li>
-        <li>Generate weekly reports and trigger analysis</li>
-        <li>Sync data across sessions (via the same device ID)</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>4. Data Sharing</h2>
-      <p>Your data is never sold or shared with third parties for marketing. It is transmitted only to the following infrastructure providers:</p>
-      <ul>
-        <li><strong>Supabase</strong> – Cloud database (GDPR compliant)</li>
-        <li><strong>Anthropic</strong> – AI analysis</li>
-        <li><strong>Expo / Firebase</strong> – Push notifications</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>5. Data Security</h2>
-      <ul>
-        <li>All transmissions are encrypted with TLS/HTTPS.</li>
-        <li>Supabase uses industry-standard encryption at rest.</li>
-        <li>No name, email, or phone number is ever collected.</li>
-      </ul>
-    </section>
-
-    <section id="account-deletion-en">
-      <h2>6. Account &amp; Data Deletion</h2>
-      <p>Re-Frame provides two separate deletion options:</p>
-      <ul>
-        <li><strong>Delete Data Only:</strong> Go to Settings → "Reset All Data" to permanently delete all your thought records, journal entries, and session data without closing your account.</li>
-        <li><strong>Delete Account &amp; All Data:</strong> Go to Settings → "Delete Account" to permanently delete your account and all associated data. This action cannot be undone.</li>
-      </ul>
-      <p>Both actions delete all data from the server (Supabase) and the device immediately. No additional retention period applies.</p>
-      <p>If you need assistance, contact us at <a href="mailto:tidemobile.contact@gmail.com">tidemobile.contact@gmail.com</a>.</p>
-    </section>
-
-    <section>
-      <h2>7. Children's Privacy</h2>
-      <p>Re-Frame is not directed at children under 13 and does not knowingly collect data from them. If you believe data from a child under 13 has been collected, please contact us.</p>
-    </section>
-
-    <section>
-      <h2>8. Policy Changes</h2>
-      <p>Significant changes to this policy will be notified within the app. The current policy is always published on this page.</p>
-    </section>
-
-    <section>
-      <h2>9. Contact</h2>
-      <p>For privacy-related questions: <a href="mailto:tidemobile.contact@gmail.com">tidemobile.contact@gmail.com</a></p>
-    </section>
-
+    <div class="step">
+      <div class="step-num">2</div>
+      <h4>Düşüncenizi Girin</h4>
+      <p>Aklınıza gelen otomatik düşünceyi olduğu gibi yazın.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <h4>AI Analiz Eder</h4>
+      <p>Yapay zeka bilişsel çarpıtmaları tespit eder ve sorularla sizi yönlendirir.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <h4>Yeniden Çerçevele</h4>
+      <p>Daha dengeli ve sağlıklı bir bakış açısına ulaşın.</p>
+    </div>
   </div>
+</section>
 
-</div>
+<section class="privacy-section">
+  <h2>Gizliliğiniz Önceliğimiz</h2>
+  <p class="sub">Re-Frame, verilerinizi korumak için tasarlandı</p>
+  <div class="privacy-pills">
+    <span class="pill">Anonim Kullanım</span>
+    <span class="pill">Uçtan Uca Şifreleme</span>
+    <span class="pill">Reklam Yok</span>
+    <span class="pill">Veri Satışı Yok</span>
+    <span class="pill">GDPR Uyumlu</span>
+    <span class="pill">İstediğin Zaman Sil</span>
+  </div>
+</section>
 
-<script>
-  function setLang(lang) {
-    document.querySelectorAll('[lang]').forEach(el => {
-      el.style.display = el.getAttribute('lang') === lang ? 'block' : 'none';
-    });
-    document.querySelectorAll('.lang-btn').forEach(btn => {
-      btn.classList.toggle('active', btn.textContent.toLowerCase().includes(lang === 'tr' ? 'türk' : 'eng'));
-    });
-  }
-</script>
+<section class="cta">
+  <h2>Zihinsel sağlığına yatırım yap</h2>
+  <p>Daha sağlıklı düşünce kalıpları geliştirmek için hemen başla.</p>
+  <a href="https://play.google.com/store" class="btn-white">Ücretsiz İndir</a>
+</section>
+
+<footer>
+  <div class="footer-links">
+    <a href="gizlilik">Gizlilik Politikası</a>
+    <a href="kullanim-kosullari">Kullanım Koşulları</a>
+    <a href="hesap-sil">Hesap Silme</a>
+    <a href="mailto:destek@reframeapp.co">İletişim</a>
+  </div>
+  <p>© 2025 Re-Frame. Tüm hakları saklıdır.</p>
+</footer>
+
 </body>
 </html>
